@@ -1,0 +1,17 @@
+.venv/
+.venv/
+.pw-user/
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.pyc
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+output/
